@@ -1,0 +1,6 @@
+{
+  "name": "The Seashell Dime Game",
+  "description": "A Material You therapy reflection app based on Dr. Marsha Linehan's DBT Dime Game, dropping 10¢ seashells into a transparent jar to guide whether and how strongly to ask a question.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

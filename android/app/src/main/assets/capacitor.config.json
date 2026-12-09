@@ -1,0 +1,23 @@
+{
+	"appId": "com.seashelldimegame.app",
+	"appName": "The Seashell Dime Game",
+	"webDir": "dist",
+	"backgroundColor": "#F6F8F6",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#F6F8F6",
+		"resolveServiceWorkerRequests": false
+	},
+	"ios": {
+		"contentInset": "automatic"
+	},
+	"plugins": {
+		"StatusBar": {
+			"overlaysWebView": false,
+			"style": "LIGHT",
+			"backgroundColor": "#F6F8F6"
+		}
+	}
+}

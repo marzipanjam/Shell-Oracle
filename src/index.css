@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --md-surface: #F6F8F6;
+  --md-surface-dim: #EEF2EE;
+  --md-surface-container-low: #F1F5F2;
+  --md-surface-container: #EBF0ED;
+  --md-surface-container-high: #E2E9E4;
+  --md-on-surface: #17211E;
+  --md-on-surface-variant: #44534D;
+  --md-outline: rgba(23, 33, 30, 0.18);
+  --md-outline-variant: rgba(23, 33, 30, 0.10);
+
+  --md-primary: #1F6B60;
+  --md-primary-hover: #195950;
+  --md-on-primary: #FFFFFF;
+  --md-primary-container: #CDE8E1;
+  --md-on-primary-container: #0D3831;
+
+  --md-secondary-container: #DCE5DF;
+  --md-on-secondary-container: #1F2D28;
+
+  --md-shell-cream: #EDE0CE;
+  --md-shell-sand: #D5BEA2;
+  --md-shell-ink: #8E7355;
+  --md-shell-fill-scallop: #EFE3D3;
+  --md-shell-fill-spiral: #E8D6BF;
+  --md-shell-fill-cowrie: #F5ECE1;
+  --md-shell-fill-auger: #E5D1B8;
+  --md-shell-fill-nautilus: #F2E4D2;
+  --md-shell-fill-clam: #F4EADF;
+  --md-shell-stroke: #8E7355;
+  --md-shell-stroke-deep: #7C6246;
+  --md-shell-ridge: #A88E70;
+  --md-shell-ridge-soft: #C4AC90;
+
+  --md-danger: #B33A3A;
+  --md-on-danger: #FFFFFF;
+
+  --md-jar-stroke: rgba(93, 116, 109, 0.42);
+  --md-jar-tick: rgba(75, 91, 85, 0.34);
+  --md-jar-shadow: rgba(23, 33, 30, 0.08);
+  --md-jar-base-tint: rgba(93, 116, 109, 0.24);
+  --md-jar-highlight: rgba(255, 255, 255, 0.72);
+  --md-jar-fill-edge: rgba(255, 255, 255, 0.62);
+  --md-jar-fill-mid: rgba(220, 232, 227, 0.16);
+  --md-jar-rim-top: rgba(255, 255, 255, 0.88);
+  --md-jar-rim-bottom: rgba(207, 224, 218, 0.55);
+}
+
+.dark {
+  --md-surface: #0F1513;
+  --md-surface-dim: #0B100E;
+  --md-surface-container-low: #161E1B;
+  --md-surface-container: #1D2723;
+  --md-surface-container-high: #26332E;
+  --md-on-surface: #E7EFEA;
+  --md-on-surface-variant: #A8B8B1;
+  --md-outline: rgba(231, 239, 234, 0.22);
+  --md-outline-variant: rgba(231, 239, 234, 0.11);
+
+  --md-primary: #6DD5C3;
+  --md-primary-hover: #82DFCF;
+  --md-on-primary: #062E28;
+  --md-primary-container: #1B4B43;
+  --md-on-primary-container: #BEECE3;
+
+  --md-secondary-container: #26342F;
+  --md-on-secondary-container: #DDE8E2;
+
+  --md-shell-cream: #7C6E5F;
+  --md-shell-sand: #675A4C;
+  --md-shell-ink: #B09F8B;
+  --md-shell-fill-scallop: #7C6E5F;
+  --md-shell-fill-spiral: #6F6152;
+  --md-shell-fill-cowrie: #887969;
+  --md-shell-fill-auger: #675A4C;
+  --md-shell-fill-nautilus: #807161;
+  --md-shell-fill-clam: #847666;
+  --md-shell-stroke: #A89783;
+  --md-shell-stroke-deep: #3C3329;
+  --md-shell-ridge: #4B4035;
+  --md-shell-ridge-soft: #594D40;
+
+  --md-danger: #F28B82;
+  --md-on-danger: #410E0B;
+
+  --md-jar-stroke: rgba(203, 224, 216, 0.46);
+  --md-jar-tick: rgba(203, 224, 216, 0.36);
+  --md-jar-shadow: rgba(0, 0, 0, 0.36);
+  --md-jar-base-tint: rgba(203, 224, 216, 0.22);
+  --md-jar-highlight: rgba(255, 255, 255, 0.34);
+  --md-jar-fill-edge: rgba(203, 224, 216, 0.14);
+  --md-jar-fill-mid: rgba(180, 212, 200, 0.04);
+  --md-jar-rim-top: rgba(220, 238, 231, 0.28);
+  --md-jar-rim-bottom: rgba(170, 202, 190, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--md-surface);
+    color: var(--md-on-surface);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
