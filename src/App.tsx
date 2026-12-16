@@ -757,7 +757,7 @@ export default function App() {
                     Decide whether—and how strongly—to ask your question.
                   </h1>
                   <p className="text-sm sm:text-base text-[var(--md-on-surface-variant)] leading-relaxed">
-                    Answer 10 sequential questions. Each “Yes” drops a seashell into your jar; each “No” moves to the next step. At the end, your shell tally will reveal guidance informed by DBT.
+                    Answer 10 questions. Each “Yes” drops a seashell into your jar; each “No” moves to the next step. At the end, your shell tally will reveal guidance informed by DBT.
                   </p>
                 </div>
 
@@ -798,7 +798,7 @@ export default function App() {
                       htmlFor="recipient-input"
                       className="block text-sm font-medium text-[var(--md-on-surface)]"
                     >
-                      Who are you asking?{' '}
+                      Who are you considering asking?{' '}
                       <span className="font-normal text-[var(--md-on-surface-variant)]">
                         (optional)
                       </span>
@@ -846,7 +846,7 @@ export default function App() {
                     onClick={() => setAboutOpen(true)}
                     className="font-medium text-[var(--md-primary)] hover:underline whitespace-nowrap shrink-0 cursor-pointer py-1"
                   >
-                    Acknowledgements &amp; scale
+                    Acknowledgements &amp; Guidance Scale
                   </button>
                 </div>
               </div>

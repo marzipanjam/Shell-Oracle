@@ -739,8 +739,8 @@ export const TransparentShellJar: React.FC<TransparentShellJarProps> = ({
         }
         className={`relative flex items-center justify-center rounded-3xl ${
           compact
-            ? 'w-44 h-52 sm:w-48 sm:h-56'
-            : 'w-44 h-52 sm:w-48 sm:h-56 lg:w-64 lg:h-76'
+            ? 'w-[212px] h-[256px] sm:w-[229px] sm:h-[273px] max-w-full'
+            : 'w-[229px] h-[273px] sm:w-[247px] sm:h-[300px] lg:w-[317px] lg:h-[379px] max-w-full'
         } ${
           canShake
             ? 'cursor-grab active:cursor-grabbing touch-none select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)]'
